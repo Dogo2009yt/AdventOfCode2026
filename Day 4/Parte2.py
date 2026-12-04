@@ -20,7 +20,7 @@ def instruzioni(dati):
         if not conflitto: return p
 
 def prendiDati():
-    with open("data.txt") as f:
+    with open("dati.txt") as f:
         dati = f.read().split("\n")
     for riga in dati:
         rigaSeparata =[]
